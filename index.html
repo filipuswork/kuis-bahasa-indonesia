@@ -1,6 +1,3 @@
-index.html
-
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -151,18 +148,25 @@ index.html
     }
 
     .q-text em { font-style: italic; }
+    
+    /* Gaya untuk Teks Bacaan */
     .q-text .kutipan {
       display: block;
-      margin: 0.5rem 0;
-      padding: 0.6rem 0.9rem;
-      background: #faf7fd;
-      border-left: 4px solid #8e6bb5;
+      margin: 0.8rem 0;
+      padding: 0.8rem 1rem;
+      background: #f7fbfe;
+      border-left: 4px solid var(--primary-light);
       border-radius: 0 10px 10px 0;
-      font-style: italic;
-      font-weight: 500;
-      white-space: pre-line;
-      font-size: 0.9rem;
+      font-style: normal;
+      font-weight: 400;
+      font-size: 0.85rem;
+      color: #2c4b62;
+      line-height: 1.6;
     }
+
+    .q-text .kutipan p { margin-bottom: 0.5rem; }
+    .q-text .kutipan p:last-child { margin-bottom: 0; }
+    .q-text .kutipan em { font-style: italic; }
 
     /* ===== OPSI ===== */
     .options { display: flex; flex-direction: column; gap: 0.55rem; }
@@ -524,7 +528,7 @@ const QUESTIONS = [
   // ===== BAGIAN I: LHO =====
   {
     genre: "LHO", level: "tekstual", multi: false,
-    text: "Berdasarkan teks LHO \"Kopi Arabika Gayo\", manakah pernyataan yang sesuai dengan informasi mengenai perkembangbiakan kopi arabika Gayo?",
+    text: `Bacalah teks berikut!<div class="kutipan"><strong>Kopi Arabika Gayo</strong><br><br>Kopi arabika Gayo merupakan salah satu varietas kopi unggulan Indonesia yang tumbuh di dataran tinggi Gayo, Aceh. Tanaman ini termasuk dalam keluarga Rubiaceae dan dikenal sebagai <em>Coffea arabica</em>. Di Indonesia, kopi arabika Gayo dikenal sebagai <em>kopi gayo</em> dalam perdagangan, <em>kahwa</em> dalam bahasa Aceh, dan <em>kopi gunung</em> oleh masyarakat setempat.<br><br>Kopi arabika Gayo tumbuh optimal pada ketinggian 1.200–1.700 meter di atas permukaan laut dengan suhu 15–25°C. Tanaman ini membutuhkan curah hujan yang merata sepanjang tahun serta tanah vulkanik yang kaya bahan organik. Karena persyaratan tumbuh yang spesifik itulah, kopi arabika Gayo memiliki cita rasa yang khas, yaitu aroma fruity dan keasaman yang seimbang.<br><br>Tanaman kopi arabika Gayo berhabitus perdu dengan tinggi 2–3 meter. Batangnya berkayu dan bercabang. Daunnya tunggal, berwarna hijau mengilap, dengan tepi bergelombang. Bunga kopi berwarna putih dan beraroma harum, muncul pada ketiak daun. Buah kopi berbentuk bulat lonjong, berwarna hijau saat muda dan merah cerah saat matang. Di dalam buah terdapat dua biji kopi yang dilindungi lapisan lendir dan kulit keras.<br><br>Kopi arabika Gayo berkembang biak secara generatif melalui biji dan secara vegetatif melalui cangkok serta sambung pucuk. Secara generatif, biji kopi yang telah matang disemai dan akan berkecambah dalam 3–4 minggu. Secara vegetatif, sambung pucuk sering dipilih petani karena menghasilkan tanaman yang lebih cepat berbuah dan seragam. Perkembangbiakan vegetatif ini banyak diterapkan di perkebunan rakyat Gayo untuk menjaga kualitas varietas unggulan.</div>Berdasarkan teks LHO "Kopi Arabika Gayo", manakah pernyataan yang sesuai dengan informasi mengenai perkembangbiakan kopi arabika Gayo?`,
     options: [
       "Kopi arabika Gayo berkembang biak secara generatif melalui biji dan secara vegetatif melalui cangkok serta sambung pucuk.",
       "Kopi arabika Gayo berkembang biak secara generatif melalui cangkok dan secara vegetatif melalui biji.",
@@ -537,7 +541,7 @@ const QUESTIONS = [
   },
   {
     genre: "LHO", level: "inferensial", multi: false,
-    text: "Pernyataan yang menunjukkan hubungan sebab-akibat secara tepat berdasarkan teks Kopi Arabika Gayo adalah ...",
+    text: `Berdasarkan teks Kopi Arabika Gayo, pernyataan yang menunjukkan hubungan sebab-akibat secara tepat adalah ...`,
     options: [
       "Kopi arabika Gayo tumbuh optimal di dataran tinggi karena batangnya berkayu dan bercabang.",
       "Kopi arabika Gayo memiliki cita rasa khas karena tumbuh pada ketinggian dan kondisi tanah yang spesifik.",
@@ -550,7 +554,7 @@ const QUESTIONS = [
   },
   {
     genre: "LHO", level: "inferensial", multi: false,
-    text: "Sebuah kelompok tani kopi ingin memperbanyak tanaman unggulan agar cepat berbuah dan seragam. Berdasarkan informasi pada teks, tindakan yang paling tepat adalah ...",
+    text: `Sebuah kelompok tani kopi ingin memperbanyak tanaman unggulan agar cepat berbuah dan seragam. Berdasarkan informasi pada teks, tindakan yang paling tepat adalah ...`,
     options: [
       "Menyemai biji kopi yang telah matang agar tumbuh tanaman baru yang beragam.",
       "Menunggu bunga kopi berubah menjadi buah sebelum melakukan perbanyakan.",
@@ -563,7 +567,7 @@ const QUESTIONS = [
   },
   {
     genre: "LHO", level: "evaluasi", multi: false,
-    text: "Penulis ingin menambahkan paragraf penutup berisi deskripsi manfaat pada teks Kopi Arabika Gayo. Paragraf yang paling padu dan logis adalah ...",
+    text: `Penulis ingin menambahkan paragraf penutup berisi deskripsi manfaat pada teks Kopi Arabika Gayo. Paragraf yang paling padu dan logis adalah ...`,
     options: [
       "Kopi arabika Gayo memberi manfaat ekonomi dan sosial bagi masyarakat. Biji kopinya diolah menjadi minuman bernilai jual tinggi, sedangkan limbah kulit kopinya dapat dijadikan pupuk organik. Karena kualitasnya yang khas, kopi Gayo menjadi komoditas ekspor yang meningkatkan pendapatan petani sekaligus memperkenalkan Indonesia di pasar dunia.",
       "Kopi arabika Gayo memberi manfaat ekonomi bagi masyarakat. Biji kopinya diolah menjadi minuman bernilai jual tinggi. Karena tumbuh di dataran tinggi, kopi Gayo lebih mahal daripada kopi jenis lain sehingga petani menjadi kaya raya tanpa perlu bekerja keras.",
@@ -576,7 +580,7 @@ const QUESTIONS = [
   },
   {
     genre: "LHO", level: "tekstual", multi: false,
-    text: "Pilihlah ide pokok yang paling tepat untuk Teks LHO I (Lebah Madu) dan Teks LHO II (Tanah Longsor)!",
+    text: `Bacalah teks berikut!<div class="kutipan"><strong>Teks LHO I — Lebah Madu</strong><br><br>Lebah madu memiliki organ tubuh yang cukup unik. Sengat pada ujung abdomennya berfungsi untuk mempertahankan diri dari predator. Lebah juga dapat mengenali bunga sumber nektar melalui warna dan aroma. Hal ini karena lebah memiliki mata majemuk yang mampu menangkap spektrum ultraviolet serta antena yang peka terhadap bau. Seperti kebanyakan serangga sosial, lebah hidup dalam koloni yang dipimpin oleh ratu dan terdiri atas lebah pekerja serta lebah jantan.<br><br><strong>Teks LHO II — Tanah Longsor</strong><br><br>Tanah longsor disebabkan oleh banyak faktor. Secara alamiah, longsor bisa terjadi karena curah hujan yang tinggi dan struktur tanah yang labil. Namun, umumnya, faktor utama penyebab longsor adalah ulah manusia itu sendiri. Kegiatan seperti penebangan pohon secara liar, penggundulan lereng, dan pembangunan tanpa memperhatikan drainase mengakibatkan tanah kehilangan penahan dan mudah bergerak. Selain itu, alih fungsi lahan menjadi permukiman juga mengurangi daerah resapan air hujan.</div>Pilihlah ide pokok yang paling tepat untuk Teks LHO I (Lebah Madu) dan Teks LHO II (Tanah Longsor)!`,
     options: [
       "Teks I: Lebah merupakan serangga sosial. — Teks II: Hujan merupakan satu-satunya penyebab tanah longsor.",
       "Teks I: Keistimewaan organ tubuh lebah dan kemampuannya mengenali bunga. — Teks II: Penyebab-penyebab terjadinya tanah longsor di lingkungan.",
@@ -589,7 +593,7 @@ const QUESTIONS = [
   },
   {
     genre: "LHO", level: "inferensial", multi: false,
-    text: "Perbedaan isi antara Penggalan Teks LHO I (Lebah Madu) dan Penggalan Teks LHO II (Tanah Longsor) adalah ...",
+    text: `Perbedaan isi antara Penggalan Teks LHO I (Lebah Madu) dan Penggalan Teks LHO II (Tanah Longsor) adalah ...`,
     options: [
       "Teks I membahas ciri-ciri fisik hewan, sedangkan teks II menjelaskan dampak kerusakan lingkungan terhadap kehidupan manusia.",
       "Teks I menguraikan kemampuan indra dan organ tubuh lebah, sedangkan teks II membahas berbagai faktor penyebab terjadinya tanah longsor.",
@@ -602,7 +606,7 @@ const QUESTIONS = [
   },
   {
     genre: "LHO", level: "evaluasi", multi: true,
-    text: "Berdasarkan permasalahan pada teks Pencemaran Air Sungai, manakah dua kritikan yang tepat? Pilihlah dua jawaban yang benar!",
+    text: `Bacalah teks berikut!<div class="kutipan"><strong>Pencemaran Air Sungai</strong><br><br>Pencemaran air sungai disebabkan oleh beberapa faktor, namun yang paling berpengaruh adalah karena pembuangan limbah domestik dan industri ke badan air. Contohnya, limbah rumah tangga yang mengandung deterjen, pembuangan sampah plastik ke sungai, dan limbah pabrik yang tidak diolah terlebih dahulu. Zat-zat pencemar, seperti fosfat, nitrat, dan logam berat, akan larut dalam air sehingga kualitas air menurun dan biota sungai terganggu. Akibatnya, ekosistem sungai mengalami kerusakan yang sangat serius. Air menjadi keruh dan berbau, ikan-ikan mati, serta muncul berbagai penyakit pada warga yang mengonsumsi air tersebut. Selain itu, pencemaran sungai juga menyebabkan pendangkalan akibat endapan limbah. Hal ini membuat daya tampung sungai berkurang dan memicu banjir saat hujan turun.</div>Berdasarkan permasalahan pada teks Pencemaran Air Sungai, manakah dua kritikan yang tepat? Pilihlah dua jawaban yang benar!`,
     options: [
       "Masyarakat dan pemerintah seharusnya lebih serius mengelola limbah domestik dan industri agar pencemaran sungai dapat diminimalkan.",
       "Pencemaran sungai merupakan peristiwa alam biasa sehingga manusia tidak perlu melakukan upaya untuk mengatasinya.",
@@ -615,7 +619,7 @@ const QUESTIONS = [
   },
   {
     genre: "LHO", level: "tekstual", multi: false,
-    text: "Berdasarkan teks terumbu karang, apakah yang dimaksud dengan istilah \"ekosistem\"?",
+    text: `Bacalah teks berikut!<div class="kutipan"><strong>Kondisi Terumbu Karang di Pulau Seribu</strong><br><br>Terumbu karang adalah ekosistem unik yang terletak di perairan tropis dan subtropis, tepatnya di antara daratan dan laut. Ekosistem ini dikenal dengan keanekaragaman spesies tumbuhan dan hewan yang hidup di dalamnya, serta fungsinya untuk melindungi garis pantai dari abrasi. Pulau Seribu memiliki terumbu karang yang penting bagi komunitas lokal secara ekologis dan ekonomi.<br><br>Terumbu karang di Pulau Seribu mencakup area seluas 7.500 hektar. Karang di perairan ini tumbuh subur dengan kondisi air yang jernih dan salinitas yang bervariasi. Karang tampak sehat dan tidak ada tanda-tanda pemutihan (bleaching) yang parah. Terumbu karang dilapisi oleh koloni karang yang tebal, dengan beberapa area terkena pengaruh pasang surut air laut. Terdapat beberapa jalur akses untuk kegiatan peneliti dan wisatawan.<br><br>Masyarakat setempat memanfaatkan terumbu karang untuk mencari hasil laut, seperti ikan dan lobster. Terumbu karang di Pulau Seribu juga menjadi objek wisata alam. Beberapa jalur telah disiapkan untuk wisatawan, dan ada pusat informasi yang memberikan edukasi tentang ekosistem terumbu karang. Penelitian dan kegiatan konservasi juga melibatkan masyarakat.<br><br>Namun, ada beberapa tantangan terkait kebersihan dan pengelolaan, terutama mengenai sampah plastik yang masuk ke area terumbu karang. Beberapa upaya diperlukan untuk meningkatkan pengelolaan sampah dan memastikan keberlanjutan ekosistem terumbu karang. Misalnya seperti memperkuat program konservasi dan edukasi kepada masyarakat tentang pentingnya terumbu karang, serta mengajak masyarakat dalam kegiatan konservasi dan pemanfaatan berkelanjutan sumber daya terumbu karang.</div>Berdasarkan teks terumbu karang, apakah yang dimaksud dengan istilah "ekosistem"?`,
     options: [
       "Kumpulan tumbuhan yang hidup di suatu wilayah tanpa berhubungan dengan makhluk hidup lain.",
       "Lingkungan yang hanya terdiri atas hewan dan tumbuhan yang hidup di dalam hutan.",
@@ -628,7 +632,7 @@ const QUESTIONS = [
   },
   {
     genre: "LHO", level: "inferensial", multi: false,
-    text: "Apa yang paling mungkin menjadi penyebab masuknya sampah plastik ke kawasan terumbu karang di Pulau Seribu?",
+    text: `Apa yang paling mungkin menjadi penyebab masuknya sampah plastik ke kawasan terumbu karang di Pulau Seribu?`,
     options: [
       "Tingginya aktivitas pasang surut air laut yang menyebabkan perubahan kondisi air di sekitar terumbu karang.",
       "Kurangnya pengelolaan sampah dari aktivitas masyarakat dan wisatawan serta sampah yang terbawa arus laut ke kawasan terumbu karang.",
@@ -641,7 +645,7 @@ const QUESTIONS = [
   },
   {
     genre: "LHO", level: "inferensial", multi: false,
-    text: "Simpulan yang paling tepat mengenai kondisi terumbu karang di Pulau Seribu adalah ...",
+    text: `Simpulan yang paling tepat mengenai kondisi terumbu karang di Pulau Seribu adalah ...`,
     options: [
       "mengalami kerusakan ekosistem akibat aktivitas masyarakat, sehingga fungsi ekologis dan ekonominya mulai mengalami penurunan.",
       "menunjukkan kondisi yang relatif baik, memiliki manfaat ekologis dan ekonomi, tetapi masih menghadapi persoalan sampah plastik yang memerlukan pengelolaan berkelanjutan.",
@@ -654,7 +658,7 @@ const QUESTIONS = [
   },
   {
     genre: "LHO", level: "evaluasi", multi: false,
-    text: "Dalam teks disebutkan karang tumbuh subur dan tidak menunjukkan tanda-tanda pemutihan (bleaching) yang parah. Bukti tambahan yang paling tepat untuk memeriksa pernyataan tersebut benar adalah ....",
+    text: `Dalam teks disebutkan karang tumbuh subur dan tidak menunjukkan tanda-tanda pemutihan (bleaching) yang parah. Bukti tambahan yang paling tepat untuk memeriksa pernyataan tersebut benar adalah ....`,
     options: [
       "Mengumpulkan data luas kawasan terumbu karang dan membandingkannya dengan luas kawasan terumbu di pulau lain.",
       "Melakukan pengamatan langsung terhadap kondisi warna, tekstur, serta jumlah karang yang mengalami pemutihan.",
@@ -669,7 +673,7 @@ const QUESTIONS = [
   // ===== BAGIAN II: PUISI =====
   {
     genre: "Puisi", level: "tekstual", multi: true,
-    text: "Berdasarkan kedua puisi (Petani di Tengah Sawah dan Anak Jalanan), pilihlah dua pernyataan yang paling tepat menggambarkan suasana yang terbangun!",
+    text: `Bacalah kedua puisi berikut!<div class="kutipan"><strong>Puisi 1 — Petani di Tengah Sawah</strong><br><br>Kau berdiri di tengah sawah yang basah<br>Membungkuk menanam harapan di lumpur<br>Matahari membakar punggungmu<br>Namun langkahmu tak pernah surut<br><br>Kerbau dan cangkul menjadi sahabat<br>Sementara kota sibuk menghitung untung<br>Kau menabur benih di tanah yang letih<br>Berharap panen tak hanya jadi impian<br><br>Petani, kau adalah pahlawan tanpa tanda<br>Yang berjuang di bawah terik dan hujan<br>Keringatmu adalah doa yang mengalir<br>Bagi negeri yang sering melupakanmu</div><div class="kutipan"><strong>Puisi 2 — Anak Jalanan</strong><br><br>Setiap kita bertemu, anak kecil berkaleng kecil<br>Senyummu terlalu kekal untuk kenal duka<br>Tengadah padaku, pada lampu merah kota<br>Tapi kotaku jadi hilang, tanpa jiwa<br><br>Ingin aku ikut, anak kecil berkaleng kecil<br>Pulang ke bawah jembatan yang melulur sosok<br>Hidup dari kehidupan angan-angan yang gemerlapan<br>Gembira dari kemanjaan riang<br><br>Duniamu yang lebih tinggi<br>Melintas-lintas di atas air kotor,<br>tapi yang begitu kau hapal<br>Jiwa begitu murni<br>Untuk bisa membagi dukamu<br><br>Kalau kau mati, anak kecil berkaleng kecil<br>Lampu di atas itu tak ada yang punya<br>Dan kotaku, ah kotaku<br>Hidupnya tak lagi punya tanda.</div>Berdasarkan kedua puisi tersebut, pilihlah dua pernyataan yang paling tepat menggambarkan suasana yang terbangun!`,
     options: [
       "Puisi 1 menggambarkan suasana haru, kagum, dan prihatin terhadap perjuangan petani.",
       "Puisi 1 menggambarkan suasana gembira dan penuh optimisme saat melihat petani bekerja.",
@@ -682,7 +686,7 @@ const QUESTIONS = [
   },
   {
     genre: "Puisi", level: "inferensial", multi: false,
-    text: "Amanat atau pesan tersirat yang hendak disampaikan penyair melalui puisi \"Anak Jalanan\" adalah ...",
+    text: `Amanat atau pesan tersirat yang hendak disampaikan penyair melalui puisi "Anak Jalanan" adalah ...`,
     options: [
       "Menjauhi anak-anak jalanan agar tidak terpengaruh oleh pola hidup dan penderitaan mereka.",
       "Menghargai dan menghormati martabat sesama manusia tanpa memandang status sosial atau kondisi ekonominya.",
@@ -695,7 +699,7 @@ const QUESTIONS = [
   },
   {
     genre: "Puisi", level: "inferensial", multi: false,
-    text: "Makna konotasi larik \"Lampu di atas itu tak ada yang punya\" dalam konteks puisi Anak Jalanan adalah …",
+    text: `Makna konotasi larik "Lampu di atas itu tak ada yang punya" dalam konteks puisi Anak Jalanan adalah …`,
     options: [
       "Kehilangan simbol keindahan, kebahagiaan, dan harapan yang selama ini dipancarkan oleh ketabahan sang anak.",
       "Lampu di jalan raya akan redup dan menghilang secara fisik karena tidak ada lagi yang melihatnya.",
@@ -708,7 +712,7 @@ const QUESTIONS = [
   },
   {
     genre: "Puisi", level: "evaluasi", multi: false,
-    text: "Sikap atau tindakan yang paling tepat mencerminkan penerapan nilai kehidupan sosial berdasarkan pesan puisi \"Anak Jalanan\" adalah …",
+    text: `Sikap atau tindakan yang paling tepat mencerminkan penerapan nilai kehidupan sosial berdasarkan pesan puisi "Anak Jalanan" adalah …`,
     options: [
       "Memberikan sejumlah uang saku setiap kali bertemu dengan anak jalanan di lampu merah agar mereka bisa segera pulang ke rumah.",
       "Memperlakukan setiap orang dengan penuh penghormatan dan melihat keluhuran martabat mereka melampaui kondisi fisik atau status ekonominya.",
@@ -721,7 +725,7 @@ const QUESTIONS = [
   },
   {
     genre: "Puisi", level: "tekstual", multi: true,
-    text: "Berdasarkan puisi \"Luka yang Tersimpan\", manakah dua larik yang mengandung citraan gerak/kinestetik atau penglihatan secara jelas? Pilih dua jawaban!",
+    text: `Bacalah puisi berikut!<div class="kutipan"><strong>Puisi — Luka yang Tersimpan</strong><br><br>Lukamu adalah lukaku.<br>Darahmu adalah darahku<br>Kesedihan panjangmu<br>Membuat senyummu pudar<br>Hingga ke akhir tirai hidupmu<br>Lukamu tetap tersimpan.<br><br>Bagaimana bisa aku arungi perjalanan hidup ini<br>Berbekalkan sejuta lukamu<br>Mengiringi setiap langkahku<br>Menguji semangat jiwaku<br>Karena lukamu adalah lukaku<br>Tersimpan dalam duniaku!<br><br>Namun cahaya datang<br>Meruntuhkan segala dinding rasa<br>Membebaskan aku dari derita ini<br>Lukamu menjadi cerita silam<br>Dasarnya 'ku jadikan asas<br>Membangunkan semangat baru<br>Biar lukamu itu adalah lukaku<br>Tidakanku biarkan ia menjadi pemusnahku!</div>Berdasarkan puisi "Luka yang Tersimpan", manakah dua larik yang mengandung citraan gerak/kinestetik atau penglihatan secara jelas? Pilih dua jawaban!`,
     options: [
       "Mengiringi setiap langkahku.",
       "Meruntuhkan segala dinding rasa.",
@@ -734,7 +738,7 @@ const QUESTIONS = [
   },
   {
     genre: "Puisi", level: "inferensial", multi: false,
-    text: "Makna tersirat dari diksi kiasan \"Meruntuhkan segala dinding rasa\" adalah ....",
+    text: `Makna tersirat dari diksi kiasan "Meruntuhkan segala dinding rasa" adalah ....`,
     options: [
       "Menghilangkan seluruh kenangan masa lalu yang pernah memberikan kebahagiaan dalam kehidupan.",
       "Membebaskan diri dari belenggu kesedihan dan penderitaan batin yang selama ini menghambat kehidupan.",
@@ -747,7 +751,7 @@ const QUESTIONS = [
   },
   {
     genre: "Puisi", level: "inferensial", multi: false,
-    text: "Perhatikan kutipan: \"Kesedihan panjangmu / Membuat senyummu pudar\". Hubungan sebab-akibat yang tepat adalah ....",
+    text: `Perhatikan kutipan: "Kesedihan panjangmu / Membuat senyummu pudar". Hubungan sebab-akibat yang tepat adalah ....`,
     options: [
       "Kesedihan yang berkepanjangan menyebabkan seseorang sulit menemukan kembali ketenangan dan kebahagiaan dalam kehidupannya.",
       "Kesedihan yang terus membayangi kehidupan mengakibatkan kebahagiaan seseorang memudar hingga sulit dirasakan kembali.",
@@ -760,7 +764,7 @@ const QUESTIONS = [
   },
   {
     genre: "Puisi", level: "evaluasi", multi: false,
-    text: "Perhatikan kutipan: \"Biar lukamu itu adalah lukaku / Tidakanku biarkan ia menjadi pemusnahku!\". Perilaku yang paling sesuai untuk diterapkan dalam kehidupan sehari-hari adalah ....",
+    text: `Perhatikan kutipan: "Biar lukamu itu adalah lukaku / Tidakanku biarkan ia menjadi pemusnahku!". Perilaku yang paling sesuai untuk diterapkan dalam kehidupan sehari-hari adalah ....`,
     options: [
       "Menjadikan pengalaman pahit orang lain sebagai pelajaran dengan membatasi hubungan emosional agar tidak mengalami penderitaan serupa.",
       "Menghindari keterlibatan dalam masalah orang lain agar perasaan pribadi tidak terpengaruh oleh keadaan di sekitarnya.",
@@ -775,7 +779,7 @@ const QUESTIONS = [
   // ===== BAGIAN III: HIKAYAT =====
   {
     genre: "Hikayat", level: "tekstual", multi: false,
-    text: "Bagaimanakah watak Sabar berdasarkan tuturannya dalam Hikayat Dua Saudagar yang Serakah?",
+    text: `Bacalah teks hikayat berikut!<div class="kutipan"><strong>Hikayat Dua Saudagar yang Serakah</strong><br><br>Alkisah, tersebutlah dua orang saudagar bernama Malim dan Jaya. Keduanya sedang berlayar membawa dagangan berupa rempah-rempah menuju negeri seberang. Setelah sekian lama berlayar, perbekalan mereka menipis, sedangkan badai datang menghadang. Kapal mereka terdampar di sebuah pulau kecil yang tandus.<br><br>Hatta, berkatalah Malim dengan sombongnya, "Jikalau ada seribu keping emas di hadapanku, niscaya akan kuraih semuanya seorang diri". Jaya pun tiada mau kalah. Katanya, "Seratus peti rempah sekalipun, sanggup juga aku menguasainya seorang diri!"<br><br>Adapun seorang pemuda bernama Sabar yang ikut dalam rombongan berkata dengan rendah hati, "Cukuplah kiranya sekeping roti dan sedikit air untuk menghilangkan laparku." Mendengar itu, Malim dan Jaya tertawa dan menganggap Sabar terlalu mudah merasa puas.<br><br>Syahdan, ketika mereka menjelajahi pulau, terlihatlah sebuah pohon beringin yang amat besar dan ajaib. Pohon itu konon memiliki kesaktian yang dapat mengabulkan permintaan manusia. Maka, pohon itu pun menganggurkan tiga helai daunnya. Dengan ajaibnya, daun-daun tersebut berubah menjadi makanan sesuai dengan keinginan masing-masing saudagar. Ketiganya terheran-heran melihat keajaiban itu, lalu segera mengambil daun yang telah jatuh ke hadapan mereka masing-masing.<br><br>Malim memperoleh seribu keping emas, Jaya mendapat seratus peti rempah, sedangkan Sabar menerima sekeping roti beserta sedikit air. Sabar segera menyantap hidangannya. Setelah kenyang, ia berhenti makan dan bersyukur atas rezeki yang diterimanya.<br><br>Berbeda halnya dengan kedua saudagar itu. Malim dan Jaya terus menimbun kekayaan dengan rakusnya. Namun, tangan mereka tiada sanggup memikul beban sebanyak itu. Akhirnya, Malim berhenti menimbun karena kelelahan. Tiba-tiba, emas yang tersisa menjadi hidup lalu menimpa tubuhnya. Malim pun tiada berdaya menyelamatkan diri.<br><br>Adapun Jaya hanya mampu membawa satu peti rempah. Kesembilan puluh sembilan peti yang tersisa ditinggalkannya di tepi pantai. Dengan ajaibnya, peti-peti itu hidup lalu menyerang Jaya hingga ia menemui ajalnya. Sabar terperanjat melihat kejadian tersebut. Maka, sadarlah ia bahwa kesombongan dan ketamakan dapat membawa kebinasaan. Setelah meninggalkan tempat itu, Sabar melanjutkan perjalanan dengan hati yang bersyukur.</div>Bagaimanakah watak Sabar berdasarkan tuturannya dalam Hikayat Dua Saudagar yang Serakah?`,
     options: [
       "Dermawan karena bersedia membagi rotinya kepada sahabat.",
       "Pemberani karena berani menembus badai di tengah laut.",
@@ -788,7 +792,7 @@ const QUESTIONS = [
   },
   {
     genre: "Hikayat", level: "inferensial", multi: false,
-    text: "Berdasarkan keseluruhan peristiwa dalam Hikayat Dua Saudagar yang Serakah, nilai yang paling dominan adalah ...",
+    text: `Berdasarkan keseluruhan peristiwa dalam Hikayat Dua Saudagar yang Serakah, nilai yang paling dominan adalah ...`,
     options: [
       "Nilai sosial, karena ketiga tokoh menghadapi kesulitan selama pelayaran.",
       "Nilai moral, karena perbedaan sikap tokoh menunjukkan akibat kesombongan dan ketamakan serta pentingnya rasa syukur.",
@@ -801,7 +805,7 @@ const QUESTIONS = [
   },
   {
     genre: "Hikayat", level: "inferensial", multi: false,
-    text: "Simpulan yang paling tepat mengenai penyebab kebinasaan Malim dan Jaya adalah ...",
+    text: `Simpulan yang paling tepat mengenai penyebab kebinasaan Malim dan Jaya adalah ...`,
     options: [
       "Keinginan memperoleh kekayaan berlimpah membuat keduanya menimbun berlebihan dan meninggalkan sisanya sehingga mereka menjadi korban kekayaan tersebut.",
       "Keinginan memperoleh kekayaan berlimpah membuat keduanya mengabaikan kebutuhan tubuh sehingga mereka kehilangan kesempatan menikmati seluruh kekayaan.",
@@ -814,7 +818,7 @@ const QUESTIONS = [
   },
   {
     genre: "Hikayat", level: "evaluasi", multi: false,
-    text: "Pernyataan yang menunjukkan keterkaitan pesan Hikayat Dua Saudagar yang Serakah dengan situasi kehidupan sehari-hari adalah ....",
+    text: `Pernyataan yang menunjukkan keterkaitan pesan Hikayat Dua Saudagar yang Serakah dengan situasi kehidupan sehari-hari adalah ....`,
     options: [
       "Membeli pakaian saat diskon agar uang saku dapat digunakan untuk memenuhi kebutuhan lainnya.",
       "Membeli sepatu bermerek agar dapat digunakan dalam berbagai kegiatan sekolah dan di luar sekolah.",
@@ -827,7 +831,7 @@ const QUESTIONS = [
   },
   {
     genre: "Hikayat", level: "tekstual", multi: true,
-    text: "Manakah dua pernyataan yang menunjukkan latar waktu atau latar tempat yang tepat sesuai Hikayat Putra Mahkota dan Burung Emas? Pilih dua jawaban!",
+    text: `Bacalah teks hikayat berikut!<div class="kutipan"><strong>Hikayat Putra Mahkota dan Burung Emas</strong><br><br>Di sebuah kerajaan yang makmur, hiduplah seorang raja bijaksana yang memiliki putra bernama Putra Mahkota. Sejak kecil, sang pangeran dididik dalam ilmu kepemimpinan, peperangan, agama, dan sastra. Meskipun hidup berkecukupan, ia merasa ada sesuatu yang belum ditemukan dalam hidupnya.<br><br>Suatu malam, Putra Mahkota bermimpi melihat burung emas yang bersinar terang di atas istana. Setelah mencari tahu melalui para ahli nujum, ia mengetahui bahwa burung itu tinggal di hutan yang jauh. Ia pun meminta izin kepada ayahandanya untuk pergi mencarinya. Raja merestui kepergiannya seraya berpesan agar ia membawa kesabaran dan kebijaksanaan.<br><br>Dalam perjalanan, rombongan Putra Mahkota dihantam badai dan diserang binatang buas. Dengan keberanian dan kecerdasannya, ia berhasil menyelamatkan seluruh pengikutnya. Setelah berbulan-bulan berjalan, ia tiba di hutan tempat burung emas berada.<br><br>Di hutan itu, sedang diadakan sayembara bagi siapa pun yang ingin menangkap burung emas. Peserta harus melewati tiga ujian: menyeberangi sungai deras, menjawab teka-teki, dan membuktikan kesetiaan. Putra Mahkota berhasil menyeberangi sungai tanpa melukai makhluk hidup di dalamnya. Ketika ditanya tentang sesuatu yang lebih kuat daripada besi dan lebih tajam daripada pedang, ia menjawab bahwa kesabaran dan cinta yang tulus tidak mudah dikalahkan.<br><br>Untuk membuktikan kesetiaannya, Putra Mahkota bersedia hidup sebagai rakyat biasa. Ia membantu penduduk memperbaiki jembatan desa dan mengajarkan ilmu membaca kepada anak-anak.<br><br>Namun, seorang pemburu yang iri memfitnahnya sebagai pencuri burung emas. Putri penjaga hutan menggunakan kecerdasannya untuk membongkar fitnah tersebut. Kebenaran pun terungkap dan sang pemburu diusir.<br><br>Akhirnya, Putra Mahkota dinyatakan lulus seluruh ujian. Ia berhasil menangkap burung emas dan membawanya pulang. Mereka kemudian memimpin kerajaan dengan adil dan bijaksana, mengutamakan kesejahteraan rakyat serta memerintah dengan kasih sayang, bukan ketakutan.</div>Manakah dua pernyataan yang menunjukkan latar waktu atau latar tempat yang tepat sesuai Hikayat Putra Mahkota dan Burung Emas? Pilih dua jawaban!`,
     options: [
       "Latar waktu terjadinya peristiwa Putra Mahkota bermimpi melihat burung emas adalah pada suatu malam.",
       "Latar tempat dilaksanakannya sayembara menangkap burung emas adalah di atas kapal pelayaran.",
@@ -840,7 +844,7 @@ const QUESTIONS = [
   },
   {
     genre: "Hikayat", level: "inferensial", multi: false,
-    text: "Nilai moral yang tersembunyi dari tindakan Putra Mahkota yang bersedia hidup sebagai rakyat biasa, membantu memperbaiki jembatan desa, dan mengajarkan ilmu membaca kepada anak-anak adalah ....",
+    text: `Nilai moral yang tersembunyi dari tindakan Putra Mahkota yang bersedia hidup sebagai rakyat biasa, membantu memperbaiki jembatan desa, dan mengajarkan ilmu membaca kepada anak-anak adalah ....`,
     options: [
       "Kerendahan hati dan kepedulian untuk saling membantu tanpa memandang kedudukan sosial.",
       "Keberanian untuk menunjukkan kekuatan fisik di hadapan rakyat agar disegani.",
@@ -853,7 +857,7 @@ const QUESTIONS = [
   },
   {
     genre: "Hikayat", level: "inferensial", multi: false,
-    text: "Alasan yang paling mendasari keputusan Putra Mahkota bersedia menjalani kehidupan sebagai rakyat biasa adalah ...",
+    text: `Alasan yang paling mendasari keputusan Putra Mahkota bersedia menjalani kehidupan sebagai rakyat biasa adalah ...`,
     options: [
       "Ia ingin memperlihatkan bahwa kedudukan seorang pangeran tidak menghalanginya untuk melakukan pekerjaan yang biasa dilakukan rakyat.",
       "Ia ingin menunjukkan kepada raja bahwa dirinya mampu menyesuaikan diri dengan berbagai keadaan selama menjalani sayembara.",
@@ -866,7 +870,7 @@ const QUESTIONS = [
   },
   {
     genre: "Hikayat", level: "evaluasi", multi: false,
-    text: "Seorang siswa memiliki kemampuan akademik lebih baik daripada teman-temannya. Keterkaitan pesan hikayat dengan kehidupannya saat mengerjakan proyek kelompok adalah ...",
+    text: `Seorang siswa memiliki kemampuan akademik lebih baik daripada teman-temannya. Keterkaitan pesan hikayat dengan kehidupannya saat mengerjakan proyek kelompok adalah ...`,
     options: [
       "Menyelesaikan bagian tugasnya dengan baik agar hasil kelompok memenuhi target yang ditetapkan.",
       "Mengambil bagian tersulit dalam proyek agar kemampuan akademiknya memberikan hasil yang maksimal.",
@@ -879,7 +883,7 @@ const QUESTIONS = [
   },
   {
     genre: "Hikayat", level: "inferensial", multi: false,
-    text: "Peristiwa yang paling mungkin terjadi selanjutnya dalam perjalanan Pangeran Arif dan Baginda adalah …",
+    text: `Bacalah teks hikayat berikut!<div class="kutipan"><strong>Hikayat Pangeran Mencari Ayahnya</strong><br><br>Alkisah, seorang pangeran tampan dan gagah berani bernama Pangeran Arif sedang mencari ayahnya yang telah lama pergi ke hutan dan tak kunjung kembali. Ia ditemani oleh seekor burung garuda yang setia. Di tengah perjalanan, Pangeran Arif bertemu dengan seorang pertapa sakti yang memberitahukan bahwa ayahnya ditawan oleh raksasa di sebuah gua di lereng gunung.<br><br>Pangeran Arif dan Garuda pun berangkat menuju gunung tersebut. Di tengah perjalanan, mereka melihat seorang kijang yang terperangkap jaring pemburu. Pangeran Arif pun memberikan sebongkah batu permata miliknya kepada pemburu itu untuk membebaskan kijang tersebut.<br><br>Setelah melewati berbagai rintangan, tibalah mereka di gua tempat ayah Pangeran Arif ditawan. Namun, tiba-tiba muncul seorang raksasa besar yang menghadang. Terjadilah pertarungan sengit antara Garuda dan raksasa. Garuda berhasil mengalahkan raksasa, tetapi ia gugur karena luka parahnya. Sebelum meninggal, Garuda menyerahkan kalung yang ada di lehernya kepada Pangeran Arif. Pangeran Arif pun berhasil menyelamatkan ayahnya, dan mereka kembali ke kerajaan dengan perasaan duka atas pengorbanan Garuda.</div>Peristiwa yang paling mungkin terjadi selanjutnya dalam perjalanan Pangeran Arif dan Baginda adalah …`,
     options: [
       "Pangeran Arif dan Baginda mengurungkan niat pencarian ayahnya dan memilih menetap di Gunung Merapi.",
       "Pangeran Arif dan Baginda melanjutkan perjalanan ke arah gunung untuk menyelamatkan ayahnya dari para perampok.",
@@ -892,7 +896,7 @@ const QUESTIONS = [
   },
   {
     genre: "Hikayat", level: "inferensial", multi: false,
-    text: "Makna tersirat dari tindakan Pangeran Arif memberikan sebongkah batu permata untuk membebaskan kijang adalah …",
+    text: `Makna tersirat dari tindakan Pangeran Arif memberikan sebongkah batu permata untuk membebaskan kijang adalah …`,
     options: [
       "menunjukkan kerelaan berkorban demi melindungi sesama makhluk yang terancam bahaya tanpa merugikan pihak lain.",
       "menunjukkan kebiasaan seorang pangeran yang suka memamerkan dan membuang-buang harta kekayaannya di jalanan.",
@@ -905,7 +909,7 @@ const QUESTIONS = [
   },
   {
     genre: "Hikayat", level: "evaluasi", multi: false,
-    text: "Perasaan yang paling dominan muncul dalam diri pembaca setelah membaca keseluruhan \"Hikayat Pangeran Mencari Ayahnya\" adalah …",
+    text: `Perasaan yang paling dominan muncul dalam diri pembaca setelah membaca keseluruhan "Hikayat Pangeran Mencari Ayahnya" adalah …`,
     options: [
       "Kagum dan terharu karena menyaksikan keteguhan hati Pangeran Arif serta pengorbanan nyawa Garuda dalam membantu sesama.",
       "Kecewa dan marah karena Pangeran Arif tidak berhasil menemukan lokasi keberadaan ayahnya hingga cerita berakhir.",
@@ -1187,4 +1191,3 @@ document.addEventListener('touchend', function (e) {
 
 </body>
 </html>
-Displaying KUIS PAS B.INDO.html.
